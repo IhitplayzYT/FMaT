@@ -1,0 +1,4 @@
+textual>=8.0
+mutagen>=1.47
+textual-image>=0.8
+pillow>=10.0
